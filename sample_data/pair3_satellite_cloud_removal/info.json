@@ -1,0 +1,8 @@
+{
+  "title": "Copernicus Sentinel-2 Emulation (Cloudy vs Clear Temporal Pass)",
+  "description": "Optical multi-spectral capture with dense cumulus cloud banks and localized down-sun shadows.",
+  "source": "Sentinel-2 Multi-Temporal Open Data (CC-BY 4.0)",
+  "attribution": "European Space Agency (ESA) & FloodVision Benchmark",
+  "imagery_type": "Optical Multi-spectral (10m Resolution)",
+  "notes": "Demonstrates temporal reference pixel replacement and shadow exclusion."
+}

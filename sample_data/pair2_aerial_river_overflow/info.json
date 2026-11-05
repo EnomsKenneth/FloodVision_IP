@@ -1,0 +1,8 @@
+{
+  "title": "Suburban River Inundation (Aerial Drone Survey)",
+  "description": "High-resolution low-altitude aerial survey documenting flash flood runoff over roadway intersections and residential parkland.",
+  "source": "Urban Flooding Simulator",
+  "attribution": "FloodVision Project \u2014 Open Disaster Management Resource",
+  "imagery_type": "Aerial Orthomosaic (UAV Drone RGB)",
+  "notes": "Illustrates how impervious asphalt roadways channel flash runoff."
+}

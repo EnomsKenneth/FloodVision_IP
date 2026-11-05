@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated reports and local experiments
+outputs/
+scratch/
+
+# Backups
+*.bak
+
+# Editor
+.vscode/
+
+# Personal files in the project root (sample_data/ is kept)
+/before.png
+/cloudy.png
+/Valencia,*

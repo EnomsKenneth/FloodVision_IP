@@ -1,0 +1,8 @@
+{
+  "title": "Cloud-Obscured Flood Event (Demonstrates Masked Comparison)",
+  "description": "Satellite flood disaster capture where persistent cloud cover occludes part of the disaster zone. Demonstrates how cloud masking avoids misinterpreting clouds as dry land.",
+  "source": "NASA Earth Observatory Emulation / Open Data",
+  "attribution": "NASA Earth Observatory / USGS Landsat Open Archive",
+  "imagery_type": "Multi-spectral Optical Satellite",
+  "notes": "Enable 'Mask Clouds on Disaster Image' in Flood Analysis to exclude the cloud bank from statistical analysis."
+}

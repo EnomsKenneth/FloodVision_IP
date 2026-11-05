@@ -1,0 +1,12 @@
+{
+  "title": "Tulun Iya River Flood (Copernicus Sentinel-2)",
+  "description": "Authentic high-resolution optical observation capturing the catastrophic Iya River breach and inundated urban/agricultural sectors.",
+  "source": "European Space Agency (ESA) & Copernicus Open Access Hub",
+  "attribution": "European Space Agency (ESA) / Copernicus Sentinel-2 (CC-BY 4.0)",
+  "imagery_type": "Real Optical Multispectral (Sentinel-2 MSI 10m GSD)",
+  "latitude": 54.5611,
+  "longitude": 100.5789,
+  "location_name": "Tulun, Irkutsk, Russia (Iya River)",
+  "acquisition_date": "2019-06-29",
+  "is_real_imagery": true
+}

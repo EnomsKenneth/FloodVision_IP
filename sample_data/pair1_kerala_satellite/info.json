@@ -1,0 +1,8 @@
+{
+  "title": "Kerala 2018 Flood Emulation (Synthetic Validation Pair)",
+  "description": "High-fidelity simulated satellite imagery demonstrating riverbank overflow and inundated agricultural lowlands.",
+  "source": "Satellite Flood Simulation Generator",
+  "attribution": "FloodVision Project \u2014 Open Disaster Management Resource",
+  "imagery_type": "Simulated Optical Satellite (Multi-spectral emulation)",
+  "notes": "Includes pixel-perfect mathematical ground truth mask for algorithmic precision, recall, and IoU validation."
+}
